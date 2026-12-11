@@ -49,34 +49,34 @@ export const seasonCopy: Record<Locale, Record<Season, { label: string; eyebrow:
   en: {
     rainy: {
       label: "Rainy season pattern", eyebrow: "Wetter monsoon months",
-      description: "Across much of monsoonal Indonesia, October–March is generally associated with wetter conditions as the western monsoon brings moist air. Local timing and rainfall can vary widely.",
+      description: "October–March: the western monsoon brings moist air and more rain across much of Indonesia. Timing varies by place.",
       conditions: ["Moist monsoon flow", "More frequent rainfall", "Lush, humid landscapes"],
     },
     dry: {
       label: "Dry season pattern", eyebrow: "Relatively drier months",
-      description: "April–September is generally associated with reduced rainfall across many monsoonal areas as drier air arrives with the eastern monsoon. Dry season does not mean rain-free.",
+      description: "April–September: the eastern monsoon brings drier air and less rain. Dry does not mean rain-free.",
       conditions: ["Drier monsoon flow", "Rainfall often eases", "Brighter, warmer days"],
     },
     transition: {
       label: "Pancaroba · transition", eyebrow: "Season in transition",
-      description: "Pancaroba is the shift between wetter and drier monsoon patterns. Winds and rainfall can be less settled, and brief heavy showers may occur. The timing differs from place to place.",
+      description: "The shift between monsoons. Winds swing, rain turns erratic, short heavy showers happen. Timing differs by place.",
       conditions: ["Shifting wind direction", "Changeable rainfall", "Warm, humid afternoons"],
     },
   },
   id: {
     rainy: {
       label: "Pola musim hujan", eyebrow: "Bulan dengan monsun lebih basah",
-      description: "Di banyak wilayah Indonesia bermonsun, Oktober–Maret umumnya berkaitan dengan kondisi lebih basah saat monsun baratan membawa udara lembap. Waktu dan curah hujan setempat dapat berbeda.",
+      description: "Oktober–Maret: monsun baratan membawa udara lembap, hujan lebih sering di banyak wilayah. Waktunya beda-beda tiap tempat.",
       conditions: ["Aliran monsun lembap", "Hujan lebih sering", "Lanskap hijau dan lembap"],
     },
     dry: {
       label: "Pola musim kemarau", eyebrow: "Bulan relatif lebih kering",
-      description: "April–September umumnya berkaitan dengan berkurangnya hujan di banyak wilayah bermonsun saat udara lebih kering datang bersama monsun timuran. Kemarau bukan berarti tanpa hujan.",
+      description: "April–September: monsun timuran membawa udara lebih kering, hujan berkurang. Kemarau bukan berarti tanpa hujan.",
       conditions: ["Aliran monsun lebih kering", "Hujan cenderung berkurang", "Hari lebih cerah dan hangat"],
     },
     transition: {
       label: "Pancaroba · masa peralihan", eyebrow: "Musim sedang berganti",
-      description: "Pancaroba adalah peralihan antara pola monsun yang lebih basah dan lebih kering. Arah angin dan hujan dapat berubah-ubah; hujan lebat singkat juga mungkin terjadi. Waktunya berbeda di setiap tempat.",
+      description: "Peralihan antar-monsun. Angin berubah arah, hujan tidak menentu, hujan lebat singkat bisa datang. Waktunya beda tiap tempat.",
       conditions: ["Arah angin berubah", "Pola hujan tidak menentu", "Siang hangat dan lembap"],
     },
   },
